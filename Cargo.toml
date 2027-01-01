@@ -1,0 +1,9 @@
+[package]
+name = "harfn"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fastembed = "8.0.0"
+inquire = "0.9.5"
+owo-colors = "4"

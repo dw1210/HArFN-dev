@@ -1,5 +1,5 @@
 # HArFN: AI-Powered Automated File Organizer
-
+> This is a dev repo, so things are unstable. 
 ---
 ## Specs
 - **Language:** Rust (Edition 2024)

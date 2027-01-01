@@ -131,4 +131,4 @@ software under these terms.
 of your licenses.
 
 ## Required Notice
-Required Notice: Copyright 2027 triplecolons (https://github.com/dw1210/HArFN)
+Required Notice: Copyright 2027 triplecolons (https://github.com/dw1210/HArFN-dev)

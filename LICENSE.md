@@ -129,3 +129,6 @@ software under these terms.
 
 **Use** means anything you do with the software requiring one
 of your licenses.
+
+
+Required Notice: Copyright 2027 triplecolons (https://github.com/dw1210/HArFN)
